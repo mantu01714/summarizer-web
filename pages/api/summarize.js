@@ -13,7 +13,7 @@ export default async function handler(req, res) {
     const maxLength = parseInt(max_words, 10);
 
     const response = await axios.post(
-      'https://api-inference.huggingface.co/models/facebook/bart-large-cnn',
+      'https://router.huggingface.co/hf-inference/models/google/pegasus-xsum',
       {
         inputs: text,
         parameters: { min_length: minLength, max_length: maxLength },

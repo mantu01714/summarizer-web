@@ -133,7 +133,7 @@ export default function Home() {
           <textarea
             value={inputText}
             onChange={(e) => setInputText(e.target.value)}
-            placeholder='Enter or paste your text here'
+            placeholder='Enter or paste your text here (max:300 word)'
             style={{
               flex: 1,
               width: "100%",
